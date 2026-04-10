@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
+
+body{
+    margin:0;
+    font-family:Poppins;
+    background:linear-gradient(#d8f3dc,#b7e4c7);
+}
+
+section{
+    height:80vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#95d5b2;
+    background: url(img/gettyimages-1675060672.avif);
+}
+
+.contenido{
+    text-align:center;
+    color:white;
+}
+
+nav{
+    display:flex;
+    justify-content:center;
+    background:#74c69d;
+    position:sticky;
+    top:0;
+}
+
+ul{
+    display:flex;
+    list-style:none;}
+li{
+    padding:15px;}
+a{
+    text-decoration:none;
+    color:white;
+}
+
+.servicios{
+    text-align:center;}
+
+.items{
+    display:flex;
+    justify-content:space-around;
+    flex-wrap:wrap;
+}
+
+.item{
+    background:white;
+    margin:10px;
+    padding:10px;
+    border-radius:15px;
+}
+
+img{
+    width:200px;
+    border-radius:10px;
+}
+
+.testimonitos{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+}
+
+.card{
+    background:#b7e4c7;
+    padding:15px;
+    border-radius:15px;
+}
+
+footer{
+    background:#52b788;
+    color:white;
+    text-align:center;
+}
